@@ -17,3 +17,12 @@ Abrir y ejecutar el notebook main.ipynb en orden. Los datos se descargan automá
     main.ipynb      Notebook principal del pipeline
     README.md       Descripción del proyecto
     .gitignore      Archivos excluidos del control de versiones
+
+## Historial de la Fase 1
+
+    5a879f1 (HEAD -> main) feat: analisis exploratorio con tres visualizaciones
+    21d859b feat: limpieza de valores invalidos y duplicados
+    15319b4 feat: inspección inicial del dataset
+    19ab5d5 feat: cargar dataset cardiovascular desde UCI
+    a8f2fbc chore: agregar notebook principal del pipeline
+    b46b6ea chore: inicializar estructura del proyecto
