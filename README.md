@@ -36,3 +36,4 @@ En la Fase 2 se usó git reset HEAD~1 para deshacer un commit cuyo mensaje no er
 Esta práctica es útil antes de hacer push al remoto, cuando aún es posible reescribir el historial local sin afectar a otros colaboradores.
 
 Rama visualizaciones: boxplot de colesterol agregado.
+Rama estadisticas: resumen por grupo de edad agregado.
